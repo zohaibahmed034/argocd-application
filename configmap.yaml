@@ -1,0 +1,10 @@
+apiversion: v1
+kind: ConfigMap
+metadata:
+  name: sample-appconfig
+data:
+  app.properties: |
+    app.name=sample-application
+    app.version=1.0.0
+    environment=development
+
