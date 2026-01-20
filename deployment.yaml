@@ -2,8 +2,6 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: sample-app
-  labels:
-    app: sample-app
 spec:
   replicas: 3
   selector:
@@ -16,9 +14,8 @@ spec:
     spec:
       containers:
       - name: sample-app
-        image: nginx:1.21
-        ports:
-        - containerPort: 80
+        image: nginx:latest
+
 ---
 apiVersion: v1
 kind: Service
